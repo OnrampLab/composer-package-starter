@@ -1,0 +1,28 @@
+# PHPStan Configuration - Level 9 (Maximum Strictness)
+# Following 2025 Modern PHP Best Practices
+
+parameters:
+    level: 9
+
+    paths:
+        - src
+        - tests
+
+    # Strict Rules for Maximum Type Safety
+    strictRules:
+        allRules: true
+
+    # Catch Additional Issues
+    checkMissingIterableValueType: true
+    checkGenericClassInNonGenericObjectType: true
+    checkAlwaysTrueCheckTypeFunctionCall: true
+    checkAlwaysTrueInstanceof: true
+
+    # Ignore Errors for Vendor
+    ignoreErrors:
+        # Add specific error ignores here if needed
+
+    # Exclude Paths
+    excludePaths:
+        - vendor
+        - tests/tmp

@@ -1,0 +1,20 @@
+version: 2
+updates:
+    # Composer dependencies
+    -   directory: /
+        package-ecosystem: "composer"
+        schedule:
+            interval: "weekly"
+        open-pull-requests-limit: 10
+        reviewers:
+            - "onramplab"
+        labels:
+            - "dependencies"
+            - "php"
+
+    # GitHub Actions
+    -   directory: /
+        package-ecosystem: "github-actions"
+        schedule:
+            interval: "weekly"
+        open-pull-requests-limit: 5
